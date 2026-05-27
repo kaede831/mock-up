@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>村上工務店 | 暮らしに寄り添う、やさしいリフォーム</title>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --main-color: #e8f5e9; /* 淡いグリーン（背景・アクセント） */
+            --accent-color: #81c784; /* メイングリーン */
+            --text-color: #4a4a4a;
+            --bg-white: #ffffff;
+            --section-gap: 80px;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--text-color);
+            line-height: 1.8;
+            background-color: var(--bg-white);
+        }
+
+        /* 共通：余白・レイアウト */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        section {
+            padding: var(--section-gap) 0;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 1.8rem;
+            margin-bottom: 50px;
+            font-weight: 700;
+        }
+
+        h2 span {
+            display: block;
+            font-size: 0.9rem;
+            color: var(--accent-color);
+            margin-bottom: 10px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 40px;
+            background-color: var(--accent-color);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            transition: opacity 0.3s;
+            font-weight: bold;
+        }
+
+        .btn:hover {
+            opacity: 0.8;
+        }
+
+        /* ヘッダー */
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+            color: var(--accent-color);
+            display: flex;
+            align-items: center;
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+            margin: 0;
+            background-color: #ffffff;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-color);
+            font-size: 0.95rem;
+        }
+
+        /* ファーストビュー */
+        .hero {
+            height: 70vh;
+            background: linear-gradient(rgba(0,0,0,0.05), rgba(0,0,0,0.05)), url('1.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .hero-content {
+            background: rgba(255,255,255,0.9);
+            padding: 40px 60px;
+            border-radius: 4px;
+        }
+
+        .hero-content h1 {
+            font-size: 2.2rem;
+            margin: 0;
+            letter-spacing: 0.1em;
+        }
+
+        .hero-content p {
+            margin-top: 15px;
+            font-size: 1.1rem;
+        }
+
+        /* サービス紹介 */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .service-card {
+            background: var(--main-color);
+            padding: 30px;
+            text-align: center;
+            border-radius: 8px;
+        }
+
+        /* 特徴 */
+        .features {
+            background-color: #fafafa;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .feature-item:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+        .feature-text { flex: 1; }
+        .feature-img { flex: 1; background: #eee; height: 250px; border-radius: 10px; }
+
+        /* お問い合わせ導線（CTA） */
+        .cta {
+            background-color: var(--main-color);
+            text-align: center;
+            padding: 60px 20px;
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid #eee;
+            font-size: 0.8rem;
+        }
+
+        @media (max-width: 768px) {
+            nav { display: none; }
+            .hero-content { padding: 30px 20px; width: 80%; }
+            .hero-content h1 { font-size: 1.5rem; }
+            .feature-item { flex-direction: column !important; }
+        }
+    </style>
+</head>
+<body>
+
+<header class="container">
+    <div class="logo">
+        <span style="margin-right:10px;">🍃</span> 村上工務店
+    </div>
+    <nav>
+        <ul>
+            <li><a href="#">トップ</a></li>
+            <li><a href="#">サービス</a></li>
+            <li><a href="#">施工事例</a></li>
+            <li><a href="#">会社概要</a></li>
+            <li><a href="#">お問い合わせ</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>心安らぐ、あたらしい住まい。</h1>
+        <p>地域に根ざして30年。内装リフォームの村上工務店です。</p>
+        <a href="#" class="btn" style="margin-top:20px;">まずは無料で相談する</a>
+    </div>
+</section>
+
+<section class="container">
+    <h2><span>SERVICE</span>提供サービス</h2>
+    <div class="services">
+        <div class="service-card">
+            <h3>内装リフォーム</h3>
+            <p>壁紙・床の張り替えで、お部屋の印象を明るく一新します。</p>
+        </div>
+        <div class="service-card">
+            <h3>水回りリフォーム</h3>
+            <p>キッチン・トイレ・お風呂。毎日の生活をより快適に。</p>
+        </div>
+        <div class="service-card">
+            <h3>部分リフォーム</h3>
+            <p>手すりの設置や棚の造作など、小さなお困りごとも解決します。</p>
+        </div>
+    </div>
+</section>
+
+<section class="features">
+    <div class="container">
+        <h2><span>POINT</span>村上工務店が選ばれる理由</h2>
+        <div class="feature-item">
+            <div class="feature-img" style="background:url('1.png') center/cover;"></div>
+            <div class="feature-text">
+                <h3>1. 地域密着のスピード対応</h3>
+                <p>地元の工務店だからこそ、急なトラブルやアフターフォローにも迅速に駆けつけます。顔の見える関係を大切にしています。</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-img" style="background:url('https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=500&q=80') center/cover;"></div>
+            <div class="feature-text">
+                <h3>2. はじめての方にも優しい説明</h3>
+                <p>専門用語を使わず、図面やサンプルを使いながら丁寧に説明します。ご予算に合わせた最適なプランをご提案します。</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="cta">
+    <div class="container">
+        <h2>お見積もり・ご相談は無料です</h2>
+        <p>「こんなこと頼めるかな？」という小さなお悩みも、お気軽にご相談ください。</p>
+        <br>
+        <a href="#" class="btn">お問い合わせはこちら</a>
+    </div>
+</section>
+
+<footer>
+    <p>&copy; 2026 村上工務店 All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
